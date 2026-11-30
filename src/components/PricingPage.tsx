@@ -200,7 +200,7 @@ export function PricingPage() {
             {TRIAL_DAYS}-day free trial, then your chosen plan. You won’t be charged until{' '}
             <span className="font-semibold text-ink">{chargeHint}</span>. Cancel before your trial ends
             (date shown at Checkout and in Plan &amp; billing). All prices include VAT. Your trial includes
-            the plan you choose (Scale trials include Scale). {TIKTOK_COMING_SOON}.
+            the plan you choose. {TIKTOK_COMING_SOON}.
           </p>
           {foundingLine ? (
             <p className="mt-4 max-w-2xl rounded-[12px] border border-accent/30 bg-accent-soft/50 px-4 py-3 text-sm text-ink">
