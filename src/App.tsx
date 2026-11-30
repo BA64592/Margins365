@@ -207,7 +207,7 @@ function DashboardMain() {
         <SectionFrame
           id="workspace"
           eyebrow="Upload"
-          title="Connect your channels"
+          title="Upload your channel files"
           description="Import Shopify, Amazon or Etsy files. TikTok Shop UK (Beta): Excel import coming soon. No live store connection required."
         >
           <div id="workspace">

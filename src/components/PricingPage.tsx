@@ -159,8 +159,13 @@ const COMPARISON: CompRow[] = [
     values: { starter: 'Yes', growth: 'Yes', pro: 'Yes', scale: 'Yes' },
   },
   {
-    label: '14-day free trial (Pro features on Starter/Growth/Pro)',
-    values: { starter: 'Yes', growth: 'Yes', pro: 'Yes', scale: 'Scale trial' },
+    label: '14-day free trial',
+    values: {
+      starter: 'Yes, of this plan',
+      growth: 'Yes, of this plan',
+      pro: 'Yes, of this plan',
+      scale: 'Yes, of this plan',
+    },
   },
 ]
 
