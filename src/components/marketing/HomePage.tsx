@@ -110,7 +110,7 @@ export function HomePage() {
               Know your true profit and where it leaks
             </h1>
             <p className="mt-4 max-w-xl text-base text-subtle sm:text-lg">
-              Connect your channels and fix margin leaks in under 60 seconds. {en.positioning}
+              Find where your margin leaks and what each leak costs you. {en.positioning}
             </p>
           </div>
           {/* K55 — revert K54 equal-inset green panel; restore K48 paired visual */}
